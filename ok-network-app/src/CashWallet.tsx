@@ -17,8 +17,8 @@ const transactions = [
   { id: 'TXN-1021', name: 'Super Admin', role: 'Main Account', type: 'Wallet Transfer', amount: '− ৳ 5,000', status: 'Completed', tone: 'green' },
 ]
 
-function CashWallet() {
-  const [page, setPage] = useState<Page>('Cash Analysis')
+function CashWallet({ initialPage = 'Cash Analysis' }: { initialPage?: Page }) {
+  const [page, setPage] = useState<Page>(initialPage)
   const [period, setPeriod] = useState('This Month')
   const [entryType, setEntryType] = useState<'Cash In' | 'Cash Out'>('Cash In')
 
