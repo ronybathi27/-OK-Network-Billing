@@ -384,6 +384,8 @@ return (
   ].includes(active) ? (
 
   <Customers zones={zones} page={active} />
+) : cashWalletSubmenu.some((sub) => sub.name === active) ? (
+  <CashWallet key={active} initialPage={active as 'Cash Analysis' | 'Wallet Transfer' | 'Manual Payment' | 'Transaction History'} />
 ) : active === 'Package Management' ? (
   <PackageManagement />
 ) : active === 'Customer Connection' ? (
