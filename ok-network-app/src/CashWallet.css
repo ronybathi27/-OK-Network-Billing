@@ -223,3 +223,28 @@
     grid-column: auto;
   }
 }
+
+
+/* Cash Analysis: use the full main workspace width and prevent summary labels clipping */
+.content:has(.cash-ref-page) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+.cash-ref-page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  min-width: 0;
+  overflow-x: clip;
+}
+.cash-ref-stat > div {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.cash-ref-stat label {
+  white-space: normal;
+  overflow-wrap: normal;
+  line-height: 1.25;
+}
