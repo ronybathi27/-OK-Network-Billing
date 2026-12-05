@@ -10,12 +10,12 @@ type CashIconName =
 
 const cashIconPaths: Record<CashIconName, string> = {
   grid: 'M4 7.5A2.5 2.5 0 0 1 6.5 5H20v14H6.5A2.5 2.5 0 0 1 4 16.5z M4 9h16 M15.5 13h.01',
-  banknote: 'M3 6h18v12H3z M7 10h.01 M17 14h.01 M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6',
-  'arrow-right': 'M3 8h15a3 3 0 0 1 3 3v6H6a3 3 0 0 1-3-3z M17 8V5H6a3 3 0 0 0-3 3 M16 13h.01 M14 11l-3 3',
-  wallet: 'M4 6.5A2.5 2.5 0 0 1 6.5 4H20v16H6a3 3 0 0 1-3-3V7a.5.5 0 0 1 1-.5z M3 8h17 M16 13h.01',
-  users: 'M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8 M20 8v6 M17 11h6',
+  banknote: 'M4 7a2 2 0 0 1 2-2h14v14H6a2 2 0 0 1-2-2z M4 9h16 M12 12V3 M9 6l3-3 3 3',
+  'arrow-right': 'M4 7a2 2 0 0 1 2-2h14v14H6a2 2 0 0 1-2-2z M4 9h16 M12 15h9 M18 12l3 3-3 3',
+  wallet: 'M4 7a2 2 0 0 1 2-2h14v14H6a2 2 0 0 1-2-2z M4 9h16 M12 16V12 M9 15l3-3 3 3',
+  users: 'M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8 M20 21v-2a4 4 0 0 0-3-3.87 M17 3.13a4 4 0 0 1 0 7.75',
   calendar: 'M8 2v4 M16 2v4 M3 9h18 M5 4h14a2 2 0 0 1 2 2v14H3V6a2 2 0 0 1 2-2z',
-  chart: 'M3 21V12h4v9z M10 21V7h4v14z M17 21V3h4v18z',
+  chart: 'M3 18l6-6 4 3 7-9 M14 6h6v6',
   dollar: 'M12 2v2 M12 20v2 M19 7a3 3 0 0 0-3-3H8a3 3 0 0 0 0 6h8a3 3 0 0 1 0 6H7a3 3 0 0 1-3-3 M12 7v10',
   info: 'M12 16v-4 M12 8h.01 M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0z',
   'wallet-plus': 'M4 6.5A2.5 2.5 0 0 1 6.5 4H20v16H6a3 3 0 0 1-3-3V7a.5.5 0 0 1 1-.5z M3 8h17 M16 13h.01 M18 10v6 M15 13h6',
