@@ -79,3 +79,58 @@
     padding: 10px 0;
   }
 }
+
+
+/* Responsive card layout: prevent dashboard labels from clipping beside the sidebar */
+@media (min-width: 761px) and (max-width: 1150px) {
+  .md-customer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md-stat {
+    gap: 14px;
+    padding: 15px 16px;
+  }
+
+  .md-stat-icon {
+    flex: 0 0 56px;
+  }
+
+  .md-stat h3,
+  .md-money-copy h3,
+  .md-network-card h3 {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .md-stat p {
+    white-space: normal;
+  }
+
+  .md-money-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md-network-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .md-network-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .md-stat h3,
+  .md-money-copy h3,
+  .md-network-card h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .md-stat,
+  .md-money-card,
+  .md-network-card {
+    min-width: 0;
+  }
+}
