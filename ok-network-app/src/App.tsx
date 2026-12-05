@@ -357,16 +357,6 @@ return (
 
 
 <div className="content">
-  {active === 'Dashboard' && (
-    <div className="welcome">
-      <div>
-        <h1>Welcome to OK Network 👋</h1>
-        <p>Here is what's happening with your network today.</p>
-      </div>
-      <div className="date-box">◷ &nbsp; Admin Dashboard</div>
-    </div>
-  )}
-
   {[
     'Add Customer',
     'Customer List',
