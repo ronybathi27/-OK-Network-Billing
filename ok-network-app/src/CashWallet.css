@@ -122,3 +122,78 @@
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.7fr) minmax(0, 1fr);
   }
 }
+
+
+/* Consistent outlined icons and reference typography */
+.cash-ref-title-icon,
+.cash-ref-heading-icon,
+.cash-ref-stat-icon,
+.cash-ref-note strong span,
+.cash-ref-wallet-art span,
+.cash-ref-wallet-art b,
+.cash-ref-add-button,
+.cash-ref-transfer-form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.cash-ref-title-icon svg,
+.cash-ref-heading-icon svg,
+.cash-ref-stat-icon svg,
+.cash-ref-note strong span svg,
+.cash-ref-wallet-art svg,
+.cash-ref-add-button svg,
+.cash-ref-transfer-form button svg {
+  display: block;
+  flex: 0 0 auto;
+}
+.cash-ref-title h1 {
+  font-size: clamp(21px, 1.55vw, 25px);
+  line-height: 1.2;
+  font-weight: 750;
+  letter-spacing: -0.55px;
+}
+.cash-ref-title p {
+  color: #c4d8f2;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.cash-ref-panel-head h2 {
+  font-size: 15px;
+  line-height: 1.25;
+  letter-spacing: -0.15px;
+}
+.cash-ref-form > label,
+.cash-ref-form fieldset {
+  color: #f4f8ff;
+  font-size: 12px;
+  font-weight: 600;
+}
+.cash-ref-form input:not([type=radio]),
+.cash-ref-form select,
+.cash-ref-transfer-form input,
+.cash-ref-transfer-form select {
+  font-family: inherit;
+  font-size: 12px;
+}
+.cash-ref-form input::placeholder,
+.cash-ref-transfer-form input::placeholder {
+  color: #b5cbea;
+  opacity: 1;
+}
+.cash-ref-note p {
+  color: #edf5ff;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.cash-ref-legend {
+  color: #edf5ff;
+  font-size: 12px;
+}
+.cash-ref-table th {
+  font-size: 11px;
+  letter-spacing: .05px;
+}
+.cash-ref-table td {
+  font-size: 11px;
+}
