@@ -11,6 +11,7 @@ import ZoneManagement from './ZoneManagement'
 import Customers from './Customers'
 import PackageManagement from './pages/PackageManagement'
 import CashWallet from './CashWallet'
+import MainDashboard from './MainDashboard'
 import type { Zone } from './zoneTypes'
 const customerSubmenu = [
   { name: 'Add Customer', icon: '＋' },
@@ -401,134 +402,7 @@ return (
 ) : active === 'System Settings' ? (
   <Settings />
 ) : active === 'Dashboard' ? (
-            <>
-              <div className="section-heading">
-                <h2>Overview</h2>
-                <span>All Zones &nbsp;⌄</span>
-              </div>
-
-              <div className="stats-grid">
-                {stats.map((stat) => (
-                  <div className="stat-card" key={stat.label}>
-                    <div className="stat-top">
-                      <span>{stat.label}</span>
-                      <div className={`stat-icon ${stat.color}`}>
-                        {stat.icon}
-                      </div>
-                    </div>
-                    <h2>{stat.value}</h2>
-                    <div className="stat-bottom">
-                      <span className={stat.color}>{stat.change}</span>
-                      <span> vs last month</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              <div className="dashboard-grid">
-                <section className="panel revenue-panel">
-                  <div className="panel-header">
-                    <div>
-                      <h2>Revenue Overview</h2>
-                      <p>Monthly collection summary</p>
-                    </div>
-                    <button className="filter-button">This Year ⌄</button>
-                  </div>
-
-                  <div className="revenue-total">৳ 8,45,600</div>
-                  <div className="revenue-change">↑ 15.8% from last year</div>
-
-                  <div className="chart">
-                    {revenue.map((height, index) => (
-                      <div className="bar-column" key={months[index]}>
-                        <div
-                          className="bar"
-                          style={{ height: `${height}%` }}
-                        />
-                        <span>{months[index]}</span>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-
-                <section className="panel">
-                  <div className="panel-header">
-                    <div>
-                      <h2>Network Status</h2>
-                      <p>Infrastructure overview</p>
-                    </div>
-                    <span className="live-status">● Live</span>
-                  </div>
-
-                  <div className="network-item">
-                    <span>MikroTik Routers</span>
-                    <strong>Not Connected</strong>
-                  </div>
-                  <div className="network-item">
-                    <span>OLT Devices</span>
-                    <strong>Not Connected</strong>
-                  </div>
-                  <div className="network-item">
-                    <span>Active Connections</span>
-                    <strong>1,086</strong>
-                  </div>
-                  <div className="network-item">
-                    <span>Offline Customers</span>
-                    <strong>162</strong>
-                  </div>
-                </section>
-              </div>
-
-              <section className="panel transactions">
-                <div className="panel-header">
-                  <div>
-                    <h2>Recent Transactions</h2>
-                    <p>Latest customer payment activity</p>
-                  </div>
-                  <button className="filter-button">View All →</button>
-                </div>
-
-                <div className="table-scroll">
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>Customer</th>
-                        <th>Customer ID</th>
-                        <th>Package</th>
-                        <th>Amount</th>
-                        <th>Status</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td>Sample Customer 01</td>
-                        <td>OK001</td>
-                        <td>20 Mbps</td>
-                        <td>৳ 700</td>
-                        <td><span className="paid">Paid</span></td>
-                      </tr>
-                      <tr>
-                        <td>Sample Customer 02</td>
-                        <td>OK002</td>
-                        <td>30 Mbps</td>
-                        <td>৳ 900</td>
-                        <td><span className="pending">Pending</span></td>
-                      </tr>
-                      <tr>
-                        <td>Sample Customer 03</td>
-                        <td>OK003</td>
-                        <td>50 Mbps</td>
-                        <td>৳ 1200</td>
-                        <td><span className="paid">Paid</span></td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-                <p className="demo-note">
-                  Illustrative sample data — not connected to a live database.
-                </p>
-              </section>
-            </>
+            <MainDashboard />
           ) : (
             <section className="panel module-page">
               <div className="module-icon">▦</div>
