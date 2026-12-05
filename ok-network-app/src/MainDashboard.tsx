@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import type { ReactNode } from 'react'
 import { supabase } from './supabase'
 import './MainDashboard.css'
 
@@ -6,7 +7,7 @@ type CustomerRow = Record<string, unknown>
 
 function Icon({ name, size = 30 }: { name: string; size?: number }) {
   const common = { width: size, height: size, viewBox: '0 0 48 48', fill: 'none', stroke: 'currentColor', strokeWidth: 2.8, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, 'aria-hidden': true as const }
-  const paths: Record<string, React.ReactNode> = {
+  const paths: Record<string, ReactNode> = {
     people: <><circle cx="17" cy="16" r="7"/><circle cx="32" cy="17" r="6"/><path d="M4 39c0-8 5-13 13-13s13 5 13 13"/><path d="M29 28c7-1 14 3 15 11"/></>,
     check: <><circle cx="24" cy="24" r="19"/><path d="m14 24 7 7 14-15"/></>,
     calendar: <><rect x="6" y="9" width="36" height="33" rx="5"/><path d="M15 5v9M33 5v9M6 18h36M15 26h6M27 26h6M15 34h6"/><path d="m28 34 3 3 6-7"/></>,
@@ -118,6 +119,5 @@ export default function MainDashboard() {
         <div className="md-expiry-table-wrap"><table className="md-expiry-table"><thead><tr><th>Customer ID</th><th>Package</th><th>Expiry Date</th><th>Status</th></tr></thead><tbody>{upcoming.map(({row,expiry})=><tr key={customerIdOf(row)}><td>{customerIdOf(row)}</td><td>{packageOf(row)}</td><td>{expiry.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'})}</td><td><span className="md-expiry-badge">{Math.max(0,Math.ceil((expiry.getTime()-Date.now())/86400000))} Days</span></td></tr>)}</tbody></table>{!loading && upcoming.length===0 && <p className="md-empty">No upcoming expiry records available.</p>}</div>
       </article>
     </section>
-    <footer className="md-footer"><span>OK NETWORK © 2025. All rights reserved.</span><em>Connecting People, Building a Better Tomorrow</em></footer>
   </div>
 }
