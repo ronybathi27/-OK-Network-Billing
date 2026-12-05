@@ -50,15 +50,6 @@ const menu = [
   { name: 'System Settings', icon: '⚙' },
 ]
 
-const stats = [
-  { label: 'Total Customers', value: '1,248', change: '+12.5%', icon: '♙', color: 'blue' },
-  { label: 'Active Customers', value: '1,086', change: '+8.2%', icon: '●', color: 'green' },
-  { label: 'Total Revenue', value: '৳ 8,45,600', change: '+15.8%', icon: '৳', color: 'purple' },
-  { label: 'Pending Bills', value: '৳ 1,24,500', change: 'Pending', icon: '◷', color: 'orange' },
-]
-
-const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-const revenue = [42, 65, 50, 78, 57, 88, 68, 95, 72, 84, 62, 100]
 function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false)
   const [checkingAuth, setCheckingAuth] = useState(true)
