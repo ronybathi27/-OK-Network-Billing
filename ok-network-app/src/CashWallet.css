@@ -71,7 +71,7 @@
 .cash-ref-table th:first-child{border-radius:6px 0 0 6px}.cash-ref-table th:last-child{border-radius:0 6px 6px 0}
 .cash-ref-table td{padding:17px 8px;text-align:center;color:#9dbbe0;border-bottom:1px solid #164477}
 .cash-ref-wallet-summary{display:flex;align-items:center;justify-content:space-around;gap:12px;padding:16px 10px;min-height:178px}
-.cash-ref-donut{width:132px;height:132px;flex:0 0 132px;border-radius:50%;background:conic-gradient(#079fff 0 55%,#00c987 55% 89%,#762ce4 89% 100%);display:grid;place-items:center;position:relative;filter:drop-shadow(0 0 10px #007cff22)}
+.cash-ref-donut{width:132px;height:132px;flex:0 0 132px;border-radius:50%;background:conic-gradient(#29476a 0 100%);display:grid;place-items:center;position:relative;filter:drop-shadow(0 0 10px #007cff22)}
 .cash-ref-donut:before{content:"";width:91px;height:91px;border-radius:50%;background:#05234d;grid-area:1/1}
 .cash-ref-donut>div{grid-area:1/1;z-index:1;text-align:center}
 .cash-ref-donut strong{display:block;font-size:17px;color:#fff}.cash-ref-donut small{display:block;font-size:10px;color:#d3e5fa;margin-top:4px}
