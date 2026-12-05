@@ -197,3 +197,29 @@
 .cash-ref-table td {
   font-size: 11px;
 }
+
+
+/* Desktop: keep the three lower Cash & Wallet panels on one row. Stack only on small screens. */
+@media (min-width: 901px) {
+  .cash-ref-bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.7fr) minmax(0, 1fr);
+    align-items: stretch;
+    width: 100%;
+  }
+  .cash-ref-bottom > .cash-ref-panel {
+    min-width: 0;
+    width: 100%;
+  }
+  .cash-ref-wallets {
+    grid-column: auto;
+  }
+}
+@media (max-width: 900px) {
+  .cash-ref-bottom {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cash-ref-wallets {
+    grid-column: auto;
+  }
+}
