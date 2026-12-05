@@ -10,6 +10,7 @@ import Settings from './Settings'
 import ZoneManagement from './ZoneManagement'
 import Customers from './Customers'
 import PackageManagement from './pages/PackageManagement'
+import CashWallet from './CashWallet'
 import type { Zone } from './zoneTypes'
 const customerSubmenu = [
   { name: 'Add Customer', icon: '＋' },
@@ -20,6 +21,12 @@ const customerSubmenu = [
 ]
 const packageSubmenu = [
   { name: 'Package Management', icon: '▤' },
+]
+const cashWalletSubmenu = [
+  { name: 'Cash Analysis', icon: '▦' },
+  { name: 'Wallet Transfer', icon: '⇄' },
+  { name: 'Manual Payment', icon: '＋' },
+  { name: 'Transaction History', icon: '◷' },
 ]
 const menu = [
   { name: 'Dashboard', icon: '▦' },
@@ -33,6 +40,7 @@ const menu = [
   { name: 'Packages & Plans', icon: '▤' },
   { name: 'Resellers', icon: '♧' },
   { name: 'Accounts & Finance', icon: '▥' },
+  { name: 'Cash & Wallet', icon: '◈' },
   { name: 'Zone Management', icon: '⌖' },
   { name: 'Staff & Permissions', icon: '♟' },
   { name: 'Support & Complaints', icon: '◌' },
@@ -57,6 +65,7 @@ function App() {
   const [active, setActive] = useState('Dashboard')
   const [customerMenuOpen, setCustomerMenuOpen] = useState(false)
   const [packageMenuOpen, setPackageMenuOpen] = useState(false)
+  const [cashWalletMenuOpen, setCashWalletMenuOpen] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [zones, setZones] = useState<Zone[]>([])
 
@@ -206,6 +215,8 @@ return (
             ? customerSubmenu.some((sub) => sub.name === active)
               ? 'active'
               : ''
+            : item.name === 'Cash & Wallet'
+            ? cashWalletSubmenu.some((sub) => sub.name === active) ? 'active' : ''
             : active === item.name
               ? 'active'
               : ''
@@ -215,6 +226,8 @@ return (
   setCustomerMenuOpen(!customerMenuOpen)
 } else if (item.name === 'Packages & Plans') {
   setPackageMenuOpen(!packageMenuOpen)
+} else if (item.name === 'Cash & Wallet') {
+  setCashWalletMenuOpen(!cashWalletMenuOpen)
 } else {
   setActive(item.name)
   setMobileOpen(false)
@@ -234,6 +247,11 @@ return (
     {packageMenuOpen ? '⌄' : '›'}
   </span>
 )}
+        {item.name === 'Cash & Wallet' && (
+          <span style={{ marginLeft: 'auto' }}>
+            {cashWalletMenuOpen ? '⌄' : '›'}
+          </span>
+        )}
 
         {item.name === 'Support & Complaints' && (
           <small className="notification">5</small>
@@ -259,6 +277,17 @@ return (
           ))}
         </div>
           )}
+
+      {item.name === 'Cash & Wallet' && cashWalletMenuOpen && (
+        <div style={{ paddingLeft: '18px' }}>
+          {cashWalletSubmenu.map((sub) => (
+            <button key={sub.name} className={`nav-item ${active === sub.name ? 'active' : ''}`}
+              onClick={() => { setActive(sub.name); setMobileOpen(false) }}>
+              <span className="nav-icon">{sub.icon}</span><span>{sub.name}</span>
+            </button>
+          ))}
+        </div>
+      )}
 
       {item.name === 'Packages & Plans' && packageMenuOpen && (
         <div style={{ paddingLeft: '18px' }}>
