@@ -854,3 +854,39 @@ footer {
     width: min(240px, 42vw);
   }
 }
+
+
+/* Shared top header: blue reference treatment for search and admin area */
+.topbar {
+  background: linear-gradient(90deg, #0b1c38 0%, #0d2850 100%);
+  border-bottom: 1px solid #24436e;
+}
+.topbar .header-left h3,
+.topbar .profile-info strong {
+  color: #f1f6ff;
+}
+.topbar .header-left p,
+.topbar .profile-info span {
+  color: #a8bfdc;
+}
+.topbar .header-button,
+.topbar .menu-toggle {
+  background: #102b50;
+  border-color: #294b76;
+  color: #dbeafe;
+}
+.topbar .global-search {
+  background: #102b50;
+  border-color: #315985;
+  color: #7fc0ff;
+}
+.topbar .global-search input {
+  color: #ffffff;
+}
+.topbar .global-search input::placeholder {
+  color: #a8bfdc;
+}
+.topbar .avatar {
+  background: #1769c2;
+  color: #ffffff;
+}
