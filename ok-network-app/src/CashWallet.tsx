@@ -35,7 +35,9 @@ function CashIcon({ name, size = 18 }: { name: CashIconName; size?: number }) {
   )
 }
 
-function CashWallet() {
+type CashWalletPage = 'Cash Analysis' | 'Wallet Transfer' | 'Manual Payment' | 'Transaction History'
+
+function CashWallet(_props: { initialPage: CashWalletPage }) {
   const [period, setPeriod] = useState<Period>('30 Days')
   const [userType, setUserType] = useState<'Manager' | 'Technician'>('Manager')
 
