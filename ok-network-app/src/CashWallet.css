@@ -83,3 +83,42 @@
 @media(max-width:1250px){.cash-ref-middle{grid-template-columns:minmax(0,1.2fr) minmax(360px,1fr)}.cash-ref-bottom{grid-template-columns:minmax(240px,.85fr) minmax(400px,1.5fr)}.cash-ref-wallets{grid-column:1/-1}.cash-ref-wallet-summary{justify-content:flex-start}.cash-ref-stat{padding:11px;gap:9px}.cash-ref-stat-icon{width:48px;height:48px;flex-basis:48px;font-size:24px}.cash-ref-stat strong{font-size:21px}}
 @media(max-width:900px){.cash-ref-middle,.cash-ref-bottom{grid-template-columns:1fr}.cash-ref-wallets{grid-column:auto}.cash-ref-manual-body{grid-template-columns:minmax(0,1fr) minmax(150px,.7fr)}}
 @media(max-width:620px){.cash-ref-page{margin:-18px -12px;padding:13px 10px 18px}.cash-ref-heading{align-items:flex-start}.cash-ref-title-icon{width:38px;font-size:29px}.cash-ref-title h1{font-size:16px}.cash-ref-title p{font-size:10px}.cash-ref-date{padding:9px;font-size:10px}.cash-ref-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cash-ref-stat{min-height:90px;padding:9px;gap:8px}.cash-ref-stat-icon{width:38px;height:38px;flex-basis:38px;font-size:19px}.cash-ref-stat label{font-size:10px}.cash-ref-stat strong{font-size:17px}.cash-ref-stat small{font-size:9px}.cash-ref-panel-head{align-items:flex-start;flex-wrap:wrap}.cash-ref-panel-head h2{font-size:12px}.cash-ref-periods{width:100%;justify-content:space-between}.cash-ref-periods button{flex:1;padding:7px 3px;font-size:9px}.cash-ref-manual-body{grid-template-columns:1fr}.cash-ref-note{min-height:125px}.cash-ref-wallet-art{display:none}.cash-ref-transfer-form label{grid-template-columns:78px minmax(0,1fr)}.cash-ref-wallet-summary{justify-content:space-around}.cash-ref-bottom{gap:10px}}
+
+
+/* Reference layout alignment: keep all three lower panels inside one workspace row */
+.cash-ref-page {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+.cash-ref-bottom {
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.7fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+.cash-ref-bottom > .cash-ref-panel {
+  min-width: 0;
+  width: 100%;
+}
+.cash-ref-wallets .cash-ref-panel-head h2 {
+  white-space: normal;
+}
+.cash-ref-wallet-summary {
+  min-width: 0;
+}
+.cash-ref-donut {
+  width: clamp(92px, 8vw, 132px);
+  height: clamp(92px, 8vw, 132px);
+  flex-basis: clamp(92px, 8vw, 132px);
+}
+.cash-ref-donut:before {
+  width: 69%;
+  height: 69%;
+}
+@media (min-width: 1251px) {
+  .cash-ref-bottom {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.7fr) minmax(0, 1fr);
+  }
+}
