@@ -890,3 +890,9 @@ footer {
   background: #1769c2;
   color: #ffffff;
 }
+
+/* Dashboard workspace spacing and reference background */
+.content:has(.main-dashboard){max-width:none;margin:0;padding:0;background:#061a39}
+.content:has(.main-dashboard)>footer{display:none}
+.app:has(.main-dashboard){background:#061a39}
+.app:has(.main-dashboard) .main{background:#061a39}
